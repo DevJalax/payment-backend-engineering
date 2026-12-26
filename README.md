@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36866905/README.md)
 # Payment Switch Architecture
 
 ## Architecture decision
